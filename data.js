@@ -990,34 +990,35 @@ const AUTOMATISMES_DATA = {
       entrainement: "https://coopmaths.fr/alea/?uuid=f8019&id=can6M3-03&i=1&uuid=279da&id=5G2C-1&i=1&uuid=ac923&id=3AutoM07-2&i=1&v=eleve&numerique=1&es=211100000"
     },
     {
-      titre: "A30",
-      image: "pdfs/4e/automatismes/4e_A30_image.pdf",
+      titre: "A30 : écritre un nombre sous différentes formes",
+      image: "pdfs/5e/automatismes/5e_N19_image.png",
       video: "",
-      entrainement: ""
+      entrainement: "https://coopmaths.fr/alea/?uuid=67f4a&id=5N3autoK&i=1&uuid=13f50&id=6N1E-1&i=1&v=eleve&numerique=1&es=211100000"
+    },
     },
     {
-      titre: "A31",
+      titre: "A31 : convertir les longueurs, masses, capacité",
       image: "pdfs/4e/automatismes/4e_A31_image.pdf",
-      video: "",
-      entrainement: ""
+      video: "https://youtube.com/shorts/kRSQleN416w?si=0G4e93aZbmkCYb4j",
+      entrainement: "https://mathalea.fr/?uuid=b92fc&id=3AutoM02&n=9&d=10&s=mult*0_0.1-1.1-2.1-3.0-4.0-5.0*1*div&cd=1&tip=0&v=eleve&es=211100000"
     },
     {
-      titre: "A32",
+      titre: "A32 : identifier les angles alternes-internes et correspondants",
       image: "pdfs/4e/automatismes/4e_A32_image.pdf",
-      video: "",
-      entrainement: ""
+      video: "https://youtube.com/shorts/Jg2yYXjsZ98?si=1ItLtwOQY6f8Qonw",
+      entrainement: "https://mathsmentales.net/wall.html?a=iATlCU,fs=serif,t=&p=0~t=Diapo%201~c=1~o=true~d=normal~at=10~sl=0_i=5GB5~o=3~q=3.~t=0~n=4"
     },
     {
-      titre: "A33",
+      titre: "A33 : démontrer le parallélisme grâce aux angles",
       image: "pdfs/4e/automatismes/4e_A33_image.pdf",
-      video: "",
-      entrainement: ""
+      video: "https://www.youtube.com/watch?v=t1jBJZfNIfE",
+      entrainement: "https://mathalea.fr/?uuid=19812&id=5G4A&v=eleve&es=211100000"
     },
     {
-      titre: "A34",
+      titre: "A34 : les boucles sous scratch",
       image: "pdfs/4e/automatismes/4e_A34_image.pdf",
-      video: "",
-      entrainement: ""
+      video: "https://www.youtube.com/watch?v=qsClC4vSl9E",
+      entrainement: "https://mathalea.fr/?uuid=e9cad&id=6I1B-6&i=1&uuid=33c9b&id=3AutoI01&i=1&uuid=af3c8&id=can5A-01&i=1&uuid=8ded2&id=4I1-2&i=1&numerique=1&v=eleve&es=211100000"
     },
     {
       titre: "A35",
