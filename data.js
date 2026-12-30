@@ -1027,16 +1027,16 @@ const AUTOMATISMES_DATA = {
       entrainement: "https://mathalea.fr/?uuid=108ab&id=CM2N1I&n=5&d=10&i=1&cd=1&tip=0&numerique=1&v=eleve&es=211100000"
     },
     {
-      titre: "A36",
+      titre: "A36 : développer pour calculer",
       image: "pdfs/4e/automatismes/4e_A36_image.pdf",
-      video: "",
-      entrainement: ""
+      video: "https://youtube.com/shorts/FgeR9saMHnw?si=HtpCRAJHjhsj0Ho-",
+      entrainement: "https://mathalea.fr/?uuid=86fa8&id=5N1H&n=4&d=10&s=2&s2=4&s3=3&s4=4&cd=1&tip=0&v=eleve&es=221100000"
     },
     {
-      titre: "A37",
+      titre: "A37 : les variables sous scratch",
       image: "pdfs/4e/automatismes/4e_A37_image.pdf",
-      video: "",
-      entrainement: ""
+      video: "https://www.youtube.com/watch?v=ulVpwvx4zug",
+      entrainement: "https://mathsmentales.net/wall.html?a=iATlCU,fs=serif,t=&p=0~t=Diapo%201~c=1~o=true~d=normal~at=10~sl=0_i=5AA5~t=0~n=4"
     },
     {
       titre: "A38",
