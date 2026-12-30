@@ -1021,10 +1021,10 @@ const AUTOMATISMES_DATA = {
       entrainement: "https://mathalea.fr/?uuid=e9cad&id=6I1B-6&i=1&uuid=33c9b&id=3AutoI01&i=1&uuid=af3c8&id=can5A-01&i=1&uuid=8ded2&id=4I1-2&i=1&numerique=1&v=eleve&es=211100000"
     },
     {
-      titre: "A35",
+      titre: "A35 : trouver tous les diviseurs d'un nombre",
       image: "pdfs/4e/automatismes/4e_A35_image.pdf",
-      video: "",
-      entrainement: ""
+      video: "https://www.youtube.com/shorts/Vh7Pbsxl0dE",
+      entrainement: "https://mathalea.fr/?uuid=108ab&id=CM2N1I&n=5&d=10&i=1&cd=1&tip=0&numerique=1&v=eleve&es=211100000"
     },
     {
       titre: "A36",
