@@ -376,8 +376,8 @@ const AUTOMATISMES_DATA = {
     {
       titre: "N1",
       image: "pdfs/6e/automatismes/6e_N1_image.pdf",
-      video: "",
-      entrainement: ""
+      video: "https://youtu.be/2oBVEt83iEo",
+      entrainement: "https://mathalea.fr/?uuid=ccb32&id=CM1N3B&uuid=e47ca&id=6AutoN1-2&v=eleve&es=211100000"
     },
     {
       titre: "N2",
@@ -735,8 +735,14 @@ const AUTOMATISMES_DATA = {
       video: "https://www.youtube.com/shorts/7lLLl5cEg-k",
       entrainement: "https://coopmaths.fr/alea/?uuid=8ea24&id=5G3autoB-1&v=eleve&es=211100000"
     },
+        {
+      titre: "G9",
+      image: "pdfs/5e/automatismes/5e_G9_image.pdf",
+      video: "https://youtu.be/W4LJSSMcMcw?is=0BIeqBWQJmCtRndy",
+      entrainement: "https://mathalea.fr/?uuid=1f334&id=5G4autoA&n=10&d=10&s=3-4-5-6-7-8&i=1&cd=1&tip=0&alea=5D9X&uuid=fe08e&id=6G4A-2&n=6&d=10&s=false&i=1&cd=1&tip=0&alea=VkHd&v=eleve&es=211100000"
+    },
     {
-      titre: "G9 et G10",
+      titre: "G10",
       image: "pdfs/5e/automatismes/5e_G9_image.pdf",
       video: "https://youtube.com/shorts/xYbqwdEYgV8?is=Htq_C58aRpSkuCYn",
       entrainement: "https://coopmaths.fr/alea/?uuid=cded3&id=6G4B-2&uuid=e8d33&id=6AutoG1-5&n=1&d=10&s=5&cd=1&tip=0&v=eleve&es=221100000"
