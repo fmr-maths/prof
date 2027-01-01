@@ -618,7 +618,7 @@ const AUTOMATISMES_DATA = {
     {
       titre: "N11",
       image: "pdfs/5e/automatismes/5e_N11_image.pdf",
-      video: "",
+      video: "https://www.youtube.com/watch?v=Lmw9XssmP6E",
       entrainement: "https://coopmaths.fr/alea/?uuid=6a15e&id=5N3autoC&n=8&d=10&s=3&s2=6&cd=1&tip=0&v=eleve&es=211100000"
     },
     {
