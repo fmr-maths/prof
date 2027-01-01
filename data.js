@@ -995,7 +995,6 @@ const AUTOMATISMES_DATA = {
       video: "",
       entrainement: "https://coopmaths.fr/alea/?uuid=67f4a&id=5N3autoK&i=1&uuid=13f50&id=6N1E-1&i=1&v=eleve&numerique=1&es=211100000"
     },
-    },
     {
       titre: "A31 : convertir les longueurs, masses, capacité",
       image: "pdfs/4e/automatismes/4e_A31_image.pdf",
