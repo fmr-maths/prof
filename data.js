@@ -442,8 +442,8 @@ const AUTOMATISMES_DATA = {
     {
       titre: "M3",
       image: "pdfs/6e/automatismes/6e_M3_image.pdf",
-      video: "",
-      entrainement: ""
+      video: "https://youtube.com/shorts/kRSQleN416w?si=0G4e93aZbmkCYb4j",
+      entrainement: "https://mathalea.fr/?uuid=b92fc&id=3AutoM02&n=9&d=10&s=mult*0_0.1-1.1-2.1-3.0-4.0-5.0*1*div&cd=1&tip=0&v=eleve&es=211100000"
     },
     {
       titre: "M4",
@@ -810,8 +810,8 @@ const AUTOMATISMES_DATA = {
     {
       titre: "P2",
       image: "pdfs/5e/automatismes/5e_P2_image.pdf",
-      video: "",
-      entrainement: ""
+      video: "https://www.youtube.com/shorts/8xO9e6lcP7M",
+      entrainement: "https://mathalea.fr/?uuid=e3597&id=5P1C-flash2&n=3&d=10&qcm=0&cd=1&tip=0&v=eleve&es=211100000"
     }
   ],
     "4e": [
