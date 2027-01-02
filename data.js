@@ -690,8 +690,8 @@ const AUTOMATISMES_DATA = {
     {
       titre: "N25",
       image: "pdfs/5e/automatismes/5e_N25_image.pdf",
-      video: "",
-      entrainement: ""
+      video: "https://youtube.com/shorts/D3ht313y3BE?si=Wzm6GIGlwQ2yd3pn",
+      entrainement: "https://mathalea.fr/?uuid=84b48&id=5N5autoD-1&n=5&d=10&qcm=0&i=1&cd=1&tip=0&numerique=1&v=eleve&es=211100000"
     },
     {
       titre: "G1 et G2",
